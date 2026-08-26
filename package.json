@@ -1,0 +1,14 @@
+{
+  "name": "nirmal-baig-web3-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/validate.mjs",
+    "lint": "node --check assests/js/bootstrap.js && node --check assests/js/script.js && node --check api/contact.js && node scripts/validate.mjs",
+    "test": "npm run lint && node scripts/smoke-api.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

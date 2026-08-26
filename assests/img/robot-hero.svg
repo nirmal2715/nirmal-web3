@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 1240" width="860" height="1240" role="img" aria-label="Friendly robot mascot with a glowing amber visor">
+  <defs>
+    <linearGradient id="rbCream" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fdfaf4"/>
+      <stop offset="0.48" stop-color="#f6efe3"/>
+      <stop offset="1" stop-color="#e6d8c5"/>
+    </linearGradient>
+    <linearGradient id="rbCreamSoft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbf6ee"/>
+      <stop offset="1" stop-color="#e9dcc9"/>
+    </linearGradient>
+    <linearGradient id="rbTerra" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d08b57"/>
+      <stop offset="0.55" stop-color="#b9744a"/>
+      <stop offset="1" stop-color="#9a5833"/>
+    </linearGradient>
+    <linearGradient id="rbTerraSoft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d99a67"/>
+      <stop offset="1" stop-color="#b06d41"/>
+    </linearGradient>
+    <linearGradient id="rbVisor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#43230f"/>
+      <stop offset="1" stop-color="#22120a"/>
+    </linearGradient>
+    <radialGradient id="rbAmber" cx="0.5" cy="0.42" r="0.65">
+      <stop offset="0" stop-color="#fff3d6"/>
+      <stop offset="0.45" stop-color="#f4c983"/>
+      <stop offset="1" stop-color="#e0a04f"/>
+    </radialGradient>
+    <radialGradient id="rbCore" cx="0.5" cy="0.45" r="0.62">
+      <stop offset="0" stop-color="#fff0cf"/>
+      <stop offset="0.4" stop-color="#f2c07e"/>
+      <stop offset="0.82" stop-color="#d98a45"/>
+      <stop offset="1" stop-color="#d98a45" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rbGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f0c9a0" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#f0c9a0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rbGround" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#3b1c0c" stop-opacity="0.30"/>
+      <stop offset="0.7" stop-color="#3b1c0c" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#3b1c0c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rbHi" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="0.6" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .robot-float { transform-box: fill-box; transform-origin: center; animation: rbFloat 4.6s ease-in-out infinite; }
+    .wave-arm { transform-box: fill-box; transform-origin: 12% 92%; animation: rbWave 2.8s ease-in-out infinite; }
+    .eye-lids { transform-box: fill-box; transform-origin: center; animation: rbBlink 5.4s ease-in-out infinite; }
+    .core, .core-glow { transform-box: fill-box; transform-origin: center; }
+    .core { animation: rbCorePulse 2.9s ease-in-out infinite; }
+    .core-glow { animation: rbGlowPulse 2.9s ease-in-out infinite; }
+    .antenna-orb, .antenna-glow { transform-box: fill-box; transform-origin: center; }
+    .antenna-orb { animation: rbCorePulse 3.3s ease-in-out infinite; }
+    .antenna-glow { animation: rbGlowPulse 3.3s ease-in-out infinite; }
+    @keyframes rbFloat { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-16px); } }
+    @keyframes rbWave { 0%,100% { transform: rotate(-2deg); } 50% { transform: rotate(13deg); } }
+    @keyframes rbBlink { 0%,90%,100% { transform: scaleY(1); } 93% { transform: scaleY(0.08); } 96% { transform: scaleY(1); } }
+    @keyframes rbCorePulse { 0%,100% { transform: scale(1); opacity: 0.9; } 50% { transform: scale(1.06); opacity: 1; } }
+    @keyframes rbGlowPulse { 0%,100% { transform: scale(1); opacity: 0.55; } 50% { transform: scale(1.14); opacity: 0.9; } }
+    @media (prefers-reduced-motion: reduce) {
+      .robot-float, .wave-arm, .eye-lids, .core, .core-glow, .antenna-orb, .antenna-glow { animation: none !important; }
+    }
+  </style>
+
+  <!-- soft contact shadow -->
+  <ellipse cx="430" cy="1196" rx="252" ry="32" fill="url(#rbGround)"/>
+
+  <g class="robot-float">
+    <!-- ===== LEGS + FEET (behind torso) ===== -->
+    <g>
+      <rect x="312" y="944" width="80" height="196" rx="34" fill="url(#rbCreamSoft)" stroke="rgba(59,28,12,.12)" stroke-width="2"/>
+      <rect x="470" y="944" width="80" height="196" rx="34" fill="url(#rbCreamSoft)" stroke="rgba(59,28,12,.12)" stroke-width="2"/>
+      <circle cx="352" cy="1052" r="26" fill="#6e3313" opacity="0.9"/>
+      <circle cx="510" cy="1052" r="26" fill="#6e3313" opacity="0.9"/>
+      <rect x="272" y="1118" width="152" height="80" rx="36" fill="url(#rbTerra)" stroke="rgba(59,28,12,.16)" stroke-width="2"/>
+      <rect x="438" y="1118" width="152" height="80" rx="36" fill="url(#rbTerra)" stroke="rgba(59,28,12,.16)" stroke-width="2"/>
+      <rect x="286" y="1130" width="124" height="18" rx="9" fill="#ffffff" opacity="0.18"/>
+      <rect x="452" y="1130" width="124" height="18" rx="9" fill="#ffffff" opacity="0.18"/>
+    </g>
+
+    <!-- ===== LEFT ARM (relaxed, behind body) ===== -->
+    <g>
+      <rect x="196" y="556" width="72" height="150" rx="34" fill="url(#rbTerra)" stroke="rgba(59,28,12,.14)" stroke-width="2"/>
+      <rect x="200" y="686" width="66" height="176" rx="32" fill="url(#rbCreamSoft)" stroke="rgba(59,28,12,.12)" stroke-width="2"/>
+      <circle cx="233" cy="700" r="24" fill="#6e3313" opacity="0.9"/>
+      <circle cx="233" cy="892" r="48" fill="url(#rbCreamSoft)" stroke="rgba(59,28,12,.12)" stroke-width="2"/>
+      <path d="M198 872a48 48 0 0 0 70 0" fill="none" stroke="rgba(59,28,12,.14)" stroke-width="3"/>
+    </g>
+
+    <!-- ===== TORSO ===== -->
+    <g>
+      <path d="M250 620 Q250 500 370 500 L490 500 Q610 500 610 620 L610 900 Q610 990 520 990 L340 990 Q250 990 250 900 Z" fill="url(#rbCream)" stroke="rgba(59,28,12,.13)" stroke-width="3"/>
+      <path d="M268 560 Q290 512 372 512 L488 512 Q560 512 586 556 Q470 540 268 560 Z" fill="url(#rbHi)"/>
+      <!-- shoulders -->
+      <circle cx="256" cy="548" r="60" fill="url(#rbTerra)" stroke="rgba(59,28,12,.15)" stroke-width="2"/>
+      <circle cx="604" cy="548" r="60" fill="url(#rbTerra)" stroke="rgba(59,28,12,.15)" stroke-width="2"/>
+      <ellipse cx="240" cy="524" rx="30" ry="16" fill="#ffffff" opacity="0.22"/>
+      <ellipse cx="588" cy="524" rx="30" ry="16" fill="#ffffff" opacity="0.22"/>
+      <!-- chest inset panel -->
+      <rect x="330" y="600" width="200" height="222" rx="52" fill="#efe6d7" stroke="rgba(59,28,12,.10)" stroke-width="2"/>
+      <!-- core light -->
+      <circle class="core-glow" cx="430" cy="700" r="96" fill="url(#rbGlow)"/>
+      <circle class="core" cx="430" cy="700" r="66" fill="url(#rbCore)"/>
+      <circle cx="430" cy="700" r="66" fill="none" stroke="#e0a04f" stroke-width="4" opacity="0.7"/>
+      <circle cx="430" cy="700" r="42" fill="none" stroke="#f0c9a0" stroke-width="4" opacity="0.85"/>
+      <circle cx="412" cy="682" r="12" fill="#fff6e6" opacity="0.9"/>
+      <!-- belly divider + rivets -->
+      <path d="M300 872 Q430 892 560 872" fill="none" stroke="rgba(59,28,12,.10)" stroke-width="3"/>
+      <circle cx="296" cy="626" r="7" fill="#6e3313" opacity="0.35"/>
+      <circle cx="564" cy="626" r="7" fill="#6e3313" opacity="0.35"/>
+      <circle cx="308" cy="946" r="7" fill="#6e3313" opacity="0.35"/>
+      <circle cx="552" cy="946" r="7" fill="#6e3313" opacity="0.35"/>
+    </g>
+
+    <!-- ===== NECK ===== -->
+    <g>
+      <rect x="384" y="430" width="92" height="86" rx="26" fill="url(#rbVisor)"/>
+      <rect x="384" y="430" width="92" height="20" rx="10" fill="#5a2e14" opacity="0.8"/>
+      <ellipse cx="430" cy="508" rx="70" ry="18" fill="#e6d8c5" opacity="0.9"/>
+    </g>
+
+    <!-- ===== HEAD ===== -->
+    <g>
+      <!-- ears / side pods -->
+      <g>
+        <rect x="170" y="238" width="52" height="96" rx="26" fill="url(#rbTerra)" stroke="rgba(59,28,12,.15)" stroke-width="2"/>
+        <circle cx="196" cy="286" r="13" fill="#f0c9a0"/>
+        <rect x="638" y="238" width="52" height="96" rx="26" fill="url(#rbTerra)" stroke="rgba(59,28,12,.15)" stroke-width="2"/>
+        <circle cx="664" cy="286" r="13" fill="#f0c9a0"/>
+      </g>
+      <!-- head shell -->
+      <rect x="210" y="92" width="440" height="380" rx="122" fill="url(#rbCream)" stroke="rgba(59,28,12,.13)" stroke-width="3"/>
+      <path d="M250 150 Q286 108 372 104 Q300 128 262 220 Q244 186 250 150 Z" fill="url(#rbHi)"/>
+      <!-- visor -->
+      <rect x="262" y="190" width="336" height="190" rx="88" fill="url(#rbVisor)" stroke="rgba(59,28,12,.22)" stroke-width="2"/>
+      <path d="M300 214 Q360 190 470 196 Q560 200 566 236 Q430 214 300 258 Q288 232 300 214 Z" fill="#ffffff" opacity="0.10"/>
+      <!-- cheeks -->
+      <ellipse cx="308" cy="344" rx="26" ry="15" fill="#c8814f" opacity="0.45"/>
+      <ellipse cx="552" cy="344" rx="26" ry="15" fill="#c8814f" opacity="0.45"/>
+      <!-- eyes (blink) -->
+      <g class="eye-lids">
+        <ellipse cx="360" cy="286" rx="40" ry="50" fill="url(#rbAmber)"/>
+        <ellipse cx="500" cy="286" rx="40" ry="50" fill="url(#rbAmber)"/>
+        <circle cx="346" cy="266" r="12" fill="#fff6e6"/>
+        <circle cx="486" cy="266" r="12" fill="#fff6e6"/>
+        <circle cx="372" cy="306" r="6" fill="#fff2d6" opacity="0.8"/>
+        <circle cx="512" cy="306" r="6" fill="#fff2d6" opacity="0.8"/>
+      </g>
+      <!-- smile -->
+      <path d="M388 344 Q430 380 472 344" fill="none" stroke="#f0c9a0" stroke-width="8" stroke-linecap="round" opacity="0.9"/>
+      <!-- antenna -->
+      <rect x="424" y="46" width="12" height="58" rx="6" fill="#6e3313"/>
+      <circle class="antenna-glow" cx="430" cy="34" r="40" fill="url(#rbGlow)"/>
+      <circle class="antenna-orb" cx="430" cy="34" r="22" fill="url(#rbAmber)"/>
+      <circle cx="422" cy="27" r="6" fill="#fff6e6" opacity="0.9"/>
+    </g>
+
+    <!-- ===== RIGHT ARM (waving, in front) ===== -->
+    <g class="wave-arm">
+      <rect x="592" y="470" width="72" height="150" rx="34" fill="url(#rbTerra)" stroke="rgba(59,28,12,.14)" stroke-width="2" transform="rotate(38 628 545)"/>
+      <rect x="688" y="330" width="66" height="176" rx="32" fill="url(#rbCreamSoft)" stroke="rgba(59,28,12,.12)" stroke-width="2" transform="rotate(20 721 418)"/>
+      <circle cx="672" cy="476" r="24" fill="#6e3313" opacity="0.9"/>
+      <!-- open waving hand -->
+      <g transform="translate(766 300)">
+        <circle cx="0" cy="0" r="46" fill="url(#rbCreamSoft)" stroke="rgba(59,28,12,.12)" stroke-width="2"/>
+        <rect x="-30" y="-58" width="20" height="34" rx="10" fill="url(#rbCreamSoft)" stroke="rgba(59,28,12,.10)" stroke-width="2"/>
+        <rect x="-6" y="-64" width="20" height="38" rx="10" fill="url(#rbCreamSoft)" stroke="rgba(59,28,12,.10)" stroke-width="2"/>
+        <rect x="18" y="-58" width="20" height="34" rx="10" fill="url(#rbCreamSoft)" stroke="rgba(59,28,12,.10)" stroke-width="2"/>
+        <rect x="-52" y="-30" width="20" height="30" rx="10" fill="url(#rbCreamSoft)" stroke="rgba(59,28,12,.10)" stroke-width="2" transform="rotate(-32 -42 -15)"/>
+        <ellipse cx="-14" cy="-14" rx="16" ry="10" fill="#ffffff" opacity="0.25"/>
+      </g>
+    </g>
+  </g>
+</svg>
